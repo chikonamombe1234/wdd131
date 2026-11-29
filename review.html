@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Product review submission confirmation.">
+    <meta name="author" content="Jonathan Hondoyedzomba">
+    <title>Review Confirmation | WDD 131</title>
+    <link rel="stylesheet" href="styles/form.css">
+    <script src="scripts/products.js" defer></script>
+    <script src="scripts/review.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <h1>Review Confirmation</h1>
+    </header>
+
+    <main>
+        <section class="confirmation-card" id="confirmation" hidden>
+            <h2>Thank you for your review!</h2>
+            <p>Your feedback has been submitted.</p>
+
+            <dl id="review-details"></dl>
+
+            <p class="review-count">
+                Reviews completed: <strong id="review-count">0</strong>
+            </p>
+
+            <a class="back-link" href="form.html">Write another review</a>
+        </section>
+
+        <section class="confirmation-card" id="invalid-message" hidden>
+            <h2>Review not found</h2>
+            <p>Please submit the review form before visiting this page.</p>
+            <a class="back-link" href="form.html">Go to the review form</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>Copyright © Brigham Young University-Idaho | All rights reserved</p>
+    </footer>
+</body>
+
+</html>
