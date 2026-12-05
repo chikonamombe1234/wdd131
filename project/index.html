@@ -1,0 +1,1028 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A friendly beginner's guide to choosing houseplants and learning simple, practical indoor plant care.">
+  <meta name="theme-color" content="#f6f4ed">
+  <title>Little Leaf — Houseplants for Beginners</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #19382d;
+      --muted: #52675c;
+      --leaf: #315f46;
+      --leaf-dark: #234733;
+      --mint: #e8f0e7;
+      --cream: #f6f4ed;
+      --paper: #fffefa;
+      --gold: #e8bd6b;
+      --line: #dce4da;
+      --shadow: 0 16px 40px rgb(25 56 45 / 9%);
+      --radius: 1.25rem;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--cream);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+
+    img { display: block; max-width: 100%; }
+
+    a { color: inherit; }
+
+    button, input, select {
+      font: inherit;
+    }
+
+    button, a, select, input {
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    :focus-visible {
+      outline: 3px solid #c98c35;
+      outline-offset: 3px;
+    }
+
+    .skip-link {
+      position: absolute;
+      top: -5rem;
+      left: 1rem;
+      z-index: 10;
+      padding: .7rem 1rem;
+      background: var(--paper);
+      border-radius: .5rem;
+    }
+
+    .skip-link:focus { top: 1rem; }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 5;
+      background: rgb(246 244 237 / 94%);
+      border-bottom: 1px solid rgb(220 228 218 / 80%);
+      backdrop-filter: blur(12px);
+    }
+
+    .header-inner, .container {
+      width: min(1120px, calc(100% - 2.5rem));
+      margin-inline: auto;
+    }
+
+    .header-inner {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2rem;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: .65rem;
+      text-decoration: none;
+      font-size: 1.18rem;
+      font-weight: 800;
+      letter-spacing: -.04em;
+    }
+
+    .brand-mark {
+      display: grid;
+      width: 2.15rem;
+      aspect-ratio: 1;
+      place-items: center;
+      color: white;
+      background: var(--leaf);
+      border-radius: 50% 50% 50% 12%;
+      transform: rotate(-8deg);
+    }
+
+    .brand-mark span { transform: rotate(8deg); }
+
+    .main-nav {
+      display: flex;
+      align-items: center;
+      gap: .35rem;
+    }
+
+    .main-nav a {
+      padding: .65rem .9rem;
+      color: var(--muted);
+      text-decoration: none;
+      font-size: .94rem;
+      font-weight: 650;
+      border-radius: 999px;
+      transition: color .2s ease, background .2s ease;
+    }
+
+    .main-nav a:hover, .main-nav a[aria-current="page"] {
+      color: var(--leaf-dark);
+      background: var(--mint);
+    }
+
+    .saved-count {
+      display: inline-grid;
+      min-width: 1.35rem;
+      height: 1.35rem;
+      margin-left: .25rem;
+      padding-inline: .25rem;
+      place-items: center;
+      color: white;
+      background: var(--leaf);
+      border-radius: 999px;
+      font-size: .72rem;
+      line-height: 1;
+    }
+
+    main { min-height: 70vh; }
+
+    .page { display: none; }
+    .page.is-active { display: block; }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.05fr .95fr;
+      align-items: center;
+      gap: clamp(2rem, 6vw, 5rem);
+      padding-block: clamp(3.5rem, 8vw, 7rem);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: .5rem;
+      margin: 0 0 1rem;
+      color: var(--leaf);
+      font-size: .78rem;
+      font-weight: 800;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      width: 1.55rem;
+      height: 2px;
+      background: var(--gold);
+      content: "";
+    }
+
+    h1, h2, h3, p { margin-top: 0; }
+
+    h1, h2, h3 {
+      color: var(--ink);
+      line-height: 1.12;
+      letter-spacing: -.045em;
+    }
+
+    h1 {
+      max-width: 12ch;
+      margin-bottom: 1.25rem;
+      font-size: clamp(2.75rem, 6.2vw, 5.6rem);
+    }
+
+    h2 {
+      margin-bottom: .85rem;
+      font-size: clamp(2rem, 4vw, 3.35rem);
+    }
+
+    h3 { font-size: 1.3rem; }
+
+    .hero-copy > p:not(.eyebrow) {
+      max-width: 56ch;
+      margin-bottom: 1.7rem;
+      color: var(--muted);
+      font-size: 1.08rem;
+    }
+
+    .button-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .8rem;
+    }
+
+    .button {
+      display: inline-flex;
+      min-height: 48px;
+      align-items: center;
+      justify-content: center;
+      gap: .5rem;
+      padding: .75rem 1.15rem;
+      border: 1px solid transparent;
+      border-radius: 999px;
+      background: var(--leaf);
+      color: white;
+      cursor: pointer;
+      font-weight: 750;
+      text-decoration: none;
+      transition: transform .2s ease, background .2s ease;
+    }
+
+    .button:hover {
+      background: var(--leaf-dark);
+      transform: translateY(-2px);
+    }
+
+    .button.secondary {
+      color: var(--leaf-dark);
+      background: transparent;
+      border-color: #b9c9ba;
+    }
+
+    .button.secondary:hover { background: var(--mint); }
+
+    .hero-art {
+      position: relative;
+      min-height: 390px;
+      overflow: hidden;
+      border-radius: 48% 48% 1.5rem 1.5rem;
+      background: #dce9d8;
+      box-shadow: var(--shadow);
+    }
+
+    .hero-art img {
+      width: 100%;
+      height: 100%;
+      min-height: 390px;
+      object-fit: cover;
+    }
+
+    .hero-note {
+      position: absolute;
+      right: 1rem;
+      bottom: 1rem;
+      max-width: 220px;
+      padding: 1rem 1.1rem;
+      background: var(--paper);
+      border-radius: 1rem;
+      box-shadow: var(--shadow);
+      font-size: .92rem;
+      font-weight: 700;
+    }
+
+    .hero-note span {
+      display: block;
+      margin-bottom: .2rem;
+      color: var(--leaf);
+      font-size: .75rem;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    .section { padding-block: clamp(3.5rem, 7vw, 6rem); }
+
+    .section-soft { background: var(--mint); }
+
+    .section-heading {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .section-heading > div { max-width: 650px; }
+
+    .section-heading p {
+      max-width: 58ch;
+      margin-bottom: 0;
+      color: var(--muted);
+    }
+
+    .text-link {
+      color: var(--leaf-dark);
+      font-weight: 800;
+      text-decoration-thickness: 2px;
+      text-underline-offset: 4px;
+    }
+
+    .feature-grid, .plant-grid, .tip-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.25rem;
+    }
+
+    .feature-card, .plant-card, .tip-card, .finder-card, .checklist-card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: 0 8px 24px rgb(25 56 45 / 4%);
+    }
+
+    .feature-card { padding: 1.5rem; }
+
+    .feature-icon {
+      display: grid;
+      width: 3rem;
+      aspect-ratio: 1;
+      margin-bottom: 1.15rem;
+      place-items: center;
+      background: var(--mint);
+      border-radius: 1rem;
+      font-size: 1.4rem;
+    }
+
+    .feature-card p, .tip-card p, .plant-card p {
+      margin-bottom: 0;
+      color: var(--muted);
+    }
+
+    .plant-card {
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .plant-card img {
+      width: 100%;
+      height: 210px;
+      object-fit: cover;
+      background: var(--mint);
+    }
+
+    .plant-card-body {
+      display: flex;
+      flex: 1;
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 1.35rem;
+    }
+
+    .plant-card h3 { margin-bottom: .25rem; }
+
+    .plant-name {
+      margin-bottom: .9rem !important;
+      color: var(--leaf) !important;
+      font-size: .9rem;
+      font-style: italic;
+    }
+
+    .plant-card .button { margin-top: 1.2rem; }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .45rem;
+      margin: .9rem 0;
+    }
+
+    .tag {
+      padding: .28rem .65rem;
+      color: var(--leaf-dark);
+      background: var(--mint);
+      border-radius: 999px;
+      font-size: .75rem;
+      font-weight: 750;
+    }
+
+    .page-intro {
+      padding-block: clamp(3.5rem, 7vw, 5rem) 2rem;
+    }
+
+    .page-intro p {
+      max-width: 62ch;
+      color: var(--muted);
+      font-size: 1.08rem;
+    }
+
+    .filter-note {
+      margin-bottom: 1.25rem;
+      color: var(--muted);
+      font-size: .95rem;
+    }
+
+    .care-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(280px, .7fr);
+      align-items: start;
+      gap: 1.5rem;
+      padding-block: 2rem 5rem;
+    }
+
+    .tip-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+    .tip-card { padding: 1.4rem; }
+
+    .tip-card .feature-icon { margin-bottom: .9rem; }
+
+    .tip-card h3 { margin-bottom: .55rem; }
+
+    .checklist-card, .finder-card { padding: 1.5rem; }
+
+    .checklist-card { margin-top: 1.25rem; }
+
+    .checklist-card h3, .finder-card h2 {
+      margin-bottom: .6rem;
+    }
+
+    .checklist-card > p, .finder-card > p {
+      color: var(--muted);
+    }
+
+    .checklist {
+      display: grid;
+      gap: .8rem;
+      margin: 1.2rem 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .checklist label {
+      display: flex;
+      align-items: flex-start;
+      gap: .7rem;
+      color: var(--ink);
+    }
+
+    .checklist input {
+      width: 1.1rem;
+      height: 1.1rem;
+      margin-top: .2rem;
+      accent-color: var(--leaf);
+    }
+
+    .finder-card {
+      position: sticky;
+      top: 96px;
+    }
+
+    .finder-card h2 { font-size: 1.8rem; }
+
+    .form-field { margin-top: 1rem; }
+
+    .form-field label, .form-label {
+      display: block;
+      margin-bottom: .4rem;
+      color: var(--ink);
+      font-size: .92rem;
+      font-weight: 750;
+    }
+
+    select {
+      width: 100%;
+      min-height: 48px;
+      padding: .65rem .8rem;
+      color: var(--ink);
+      background: white;
+      border: 1px solid #b9c9ba;
+      border-radius: .7rem;
+    }
+
+    .checkbox-field {
+      display: flex;
+      align-items: flex-start;
+      gap: .65rem;
+      margin-block: 1.1rem;
+      color: var(--muted);
+      font-size: .93rem;
+    }
+
+    .checkbox-field input {
+      width: 1.1rem;
+      height: 1.1rem;
+      margin-top: .2rem;
+      accent-color: var(--leaf);
+    }
+
+    .finder-card .button { width: 100%; margin-top: .4rem; }
+
+    .form-result {
+      margin-top: 1rem;
+      padding: 1rem;
+      color: var(--leaf-dark);
+      background: var(--mint);
+      border-radius: .8rem;
+    }
+
+    .form-result:empty { display: none; }
+
+    .form-result p:last-child { margin-bottom: 0; }
+
+    .saved-panel {
+      margin-top: 1.25rem;
+      padding: 1rem;
+      border: 1px dashed #b9c9ba;
+      border-radius: .8rem;
+      color: var(--muted);
+      font-size: .9rem;
+    }
+
+    .saved-panel strong { color: var(--ink); }
+
+    .saved-list {
+      margin: .5rem 0 0;
+      padding-left: 1.2rem;
+    }
+
+    .site-footer {
+      padding-block: 2rem;
+      color: #eaf0e8;
+      background: var(--ink);
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .site-footer p { margin: 0; }
+    .site-footer small { color: #c7d4ca; }
+
+    .toast {
+      position: fixed;
+      right: 1rem;
+      bottom: 1rem;
+      z-index: 8;
+      max-width: min(360px, calc(100% - 2rem));
+      padding: .9rem 1.1rem;
+      color: white;
+      background: var(--ink);
+      border-radius: .8rem;
+      box-shadow: var(--shadow);
+    }
+
+    .toast[hidden] { display: none; }
+
+    @media (max-width: 820px) {
+      .hero { grid-template-columns: 1fr 1fr; gap: 2rem; }
+      .feature-grid, .plant-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .care-layout { grid-template-columns: 1fr; }
+      .finder-card { position: static; }
+    }
+
+    @media (max-width: 620px) {
+      .header-inner {
+        min-height: 0;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: .5rem;
+        padding-block: .75rem;
+      }
+
+      .main-nav {
+        width: 100%;
+        gap: .15rem;
+        overflow-x: auto;
+      }
+
+      .main-nav a {
+        flex: 0 0 auto;
+        padding: .55rem .7rem;
+        font-size: .86rem;
+      }
+
+      .hero { grid-template-columns: 1fr; padding-top: 3rem; }
+      .hero-art, .hero-art img { min-height: 300px; }
+      .section-heading { align-items: flex-start; flex-direction: column; }
+      .feature-grid, .plant-grid, .tip-grid { grid-template-columns: 1fr; }
+      .plant-card img { height: 230px; }
+      .footer-inner { align-items: flex-start; flex-direction: column; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#home" aria-label="Little Leaf home">
+        <span class="brand-mark" aria-hidden="true"><span>✿</span></span>
+        <span>little leaf</span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#home" aria-current="page">Home</a>
+        <a href="#plants">Plant guide</a>
+        <a href="#care">Care &amp; quiz</a>
+        <a href="#care">Saved <span class="saved-count" aria-label="0 saved plants">0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page is-active" id="home" aria-labelledby="home-title">
+      <div class="container hero">
+        <div class="hero-copy">
+          <p class="eyebrow">A calm start to plant care</p>
+          <h1 id="home-title">Grow your first little jungle.</h1>
+          <p>Houseplants make a home feel more alive. Find a plant that fits your light, your routine, and your space—then learn how to help it thrive.</p>
+          <div class="button-row">
+            <a class="button" href="#plants">Meet the plants <span aria-hidden="true">→</span></a>
+            <a class="button secondary" href="#care">Get a personal match</a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&amp;fit=crop&amp;w=1200&amp;q=85"
+               alt="Sunlit green houseplants arranged together indoors"
+               width="1200" height="1000" fetchpriority="high">
+          <div class="hero-note"><span>Small steps count</span>One healthy leaf at a time.</div>
+        </div>
+      </div>
+
+      <section class="section section-soft" aria-labelledby="start-title">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Start with what you have</p>
+              <h2 id="start-title">Plant care, made simple.</h2>
+              <p>You don't need a greenhouse or a perfect routine. A little observation and the right plant are a great beginning.</p>
+            </div>
+            <a class="text-link" href="#care">Read the care basics →</a>
+          </div>
+          <div class="feature-grid">
+            <article class="feature-card">
+              <span class="feature-icon" aria-hidden="true">☀️</span>
+              <h3>Notice your light</h3>
+              <p>Bright windows, soft indirect light, and shady corners suit different plants. Start by noticing where the sun lands.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-icon" aria-hidden="true">💧</span>
+              <h3>Water with a check</h3>
+              <p>Skip the calendar guesswork. Feel the soil first, then water when the plant's needs and potting mix call for it.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-icon" aria-hidden="true">🌱</span>
+              <h3>Choose an easy match</h3>
+              <p>Pick a plant for your real home and habits—not an imaginary perfect one. The guide can help you narrow it down.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="featured-title">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Friendly first plants</p>
+              <h2 id="featured-title">A few good places to begin.</h2>
+              <p>These resilient favorites are forgiving when you're still learning to read a plant's signals.</p>
+            </div>
+            <a class="text-link" href="#plants">See all six plants →</a>
+          </div>
+          <div class="plant-grid" id="featured-plants" aria-live="polite"></div>
+        </div>
+      </section>
+    </section>
+
+    <section class="page" id="plants" aria-labelledby="plants-title" hidden>
+      <div class="container">
+        <div class="page-intro">
+          <p class="eyebrow">The beginner's plant shelf</p>
+          <h1 id="plants-title">Find your kind of green.</h1>
+          <p>Explore easygoing indoor plants by light, watering needs, and pet safety. Every home is different, so use these profiles as a helpful starting point.</p>
+          <p class="filter-note" id="plant-count" aria-live="polite"></p>
+        </div>
+        <div class="plant-grid" id="all-plants"></div>
+      </div>
+    </section>
+
+    <section class="page" id="care" aria-labelledby="care-title" hidden>
+      <div class="container">
+        <div class="page-intro">
+          <p class="eyebrow">A practical care guide</p>
+          <h1 id="care-title">Care for the plant, not the calendar.</h1>
+          <p>Plants respond to their environment. These simple checks can help you understand what yours needs, without turning plant care into a chore.</p>
+        </div>
+
+        <div class="care-layout">
+          <div>
+            <div class="tip-grid">
+              <article class="tip-card">
+                <span class="feature-icon" aria-hidden="true">☀️</span>
+                <h3>Light: watch the window</h3>
+                <p>Bright, indirect light is strong but softened by distance or a sheer curtain. Low light means less natural brightness, not no light. Turn the pot occasionally for even growth.</p>
+              </article>
+              <article class="tip-card">
+                <span class="feature-icon" aria-hidden="true">💧</span>
+                <h3>Water: check the soil</h3>
+                <p>Push a finger into the top few centimeters of soil. If it feels dry, water thoroughly until excess drains away. Empty the saucer so roots don't sit in water.</p>
+              </article>
+              <article class="tip-card">
+                <span class="feature-icon" aria-hidden="true">🪴</span>
+                <h3>Soil: let roots breathe</h3>
+                <p>Use a pot with drainage holes and a suitable indoor potting mix. Dense, constantly wet soil can leave roots short of air. Repot when roots crowd the container.</p>
+              </article>
+              <article class="tip-card">
+                <span class="feature-icon" aria-hidden="true">🔎</span>
+                <h3>Problems: look closely</h3>
+                <p>Yellow leaves can have several causes, including overwatering, poor drainage, or changing light. Check the soil and the plant's conditions before changing your routine.</p>
+              </article>
+            </div>
+
+            <section class="checklist-card" aria-labelledby="checklist-title">
+              <h3 id="checklist-title">A gentle weekly check-in</h3>
+              <p>Use this small routine to notice changes before they become bigger problems.</p>
+              <ul class="checklist">
+                <li><label><input type="checkbox" class="care-check"> Look for new growth, damaged leaves, or pests.</label></li>
+                <li><label><input type="checkbox" class="care-check"> Feel the soil before deciding whether to water.</label></li>
+                <li><label><input type="checkbox" class="care-check"> Make sure pots drain and saucers are empty.</label></li>
+                <li><label><input type="checkbox" class="care-check"> Wipe dusty leaves so they can catch the light.</label></li>
+              </ul>
+            </section>
+          </div>
+
+          <aside class="finder-card" aria-labelledby="finder-title">
+            <p class="eyebrow">A quick match</p>
+            <h2 id="finder-title">What suits your home?</h2>
+            <p>Tell us a little about your space and we'll suggest a beginner-friendly plant.</p>
+
+            <form id="plant-finder">
+              <div class="form-field">
+                <label for="light">What kind of light do you have?</label>
+                <select id="light" name="light" required>
+                  <option value="">Choose your light</option>
+                  <option value="low">Mostly low light</option>
+                  <option value="indirect">Bright, indirect light</option>
+                  <option value="bright">A sunny, bright spot</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="routine">How often do you want to water?</label>
+                <select id="routine" name="routine" required>
+                  <option value="">Choose a routine</option>
+                  <option value="rare">As little as possible</option>
+                  <option value="weekly">About once a week</option>
+                  <option value="often">I don't mind checking often</option>
+                </select>
+              </div>
+
+              <label class="checkbox-field" for="pets">
+                <input id="pets" name="pets" type="checkbox">
+                <span>I need a pet-friendlier option for a home with cats or dogs.</span>
+              </label>
+
+              <button class="button" type="submit">Find my plant</button>
+            </form>
+
+            <div class="form-result" id="finder-result" role="status" aria-live="polite"></div>
+
+            <div class="saved-panel" aria-live="polite">
+              <strong>Saved for this visit</strong>
+              <div id="saved-plants">No plants saved yet. Use “Save plant” on a profile you like.</div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>little leaf</strong> — grow at your own pace.</p>
+      <small>Beginner-friendly guidance for a greener home.</small>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script>
+    "use strict";
+
+    const plants = [
+      {
+        name: "Snake plant",
+        latin: "Dracaena trifasciata",
+        image: "https://images.unsplash.com/photo-1593691509543-c55fb32e5cee?auto=format&fit=crop&w=900&q=80",
+        alt: "Upright, sword-shaped leaves of a snake plant",
+        summary: "An architectural, drought-tolerant plant that handles a range of indoor light.",
+        light: ["low", "indirect", "bright"],
+        routine: ["rare"],
+        petSafe: false,
+        tags: ["Low-water", "Low to bright light"]
+      },
+      {
+        name: "Spider plant",
+        latin: "Chlorophytum comosum",
+        image: "https://images.unsplash.com/photo-1572688484438-313a6e50c333?auto=format&fit=crop&w=900&q=80",
+        alt: "Green trailing foliage of a spider plant",
+        summary: "A cheerful, adaptable plant with arching leaves and little plantlets.",
+        light: ["indirect", "bright"],
+        routine: ["weekly"],
+        petSafe: true,
+        tags: ["Pet-friendlier", "Easy to propagate"]
+      },
+      {
+        name: "Pothos",
+        latin: "Epipremnum aureum",
+        image: "https://images.unsplash.com/photo-1614594975525-e45190c55d0b?auto=format&fit=crop&w=900&q=80",
+        alt: "Trailing green pothos leaves in an indoor setting",
+        summary: "A forgiving trailing vine that brings soft greenery to a shelf or hanging pot.",
+        light: ["low", "indirect"],
+        routine: ["rare", "weekly"],
+        petSafe: false,
+        tags: ["Trailing", "Forgiving"]
+      },
+      {
+        name: "ZZ plant",
+        latin: "Zamioculcas zamiifolia",
+        image: "https://images.unsplash.com/photo-1632207691143-643e2f9a6b5f?auto=format&fit=crop&w=900&q=80",
+        alt: "Glossy green leaves of a ZZ plant",
+        summary: "A sturdy choice for someone who prefers to water less often.",
+        light: ["low", "indirect"],
+        routine: ["rare"],
+        petSafe: false,
+        tags: ["Low-water", "Low-light tolerant"]
+      },
+      {
+        name: "Parlor palm",
+        latin: "Chamaedorea elegans",
+        image: "https://images.unsplash.com/photo-1597055181300-a8d9e4c7f7a3?auto=format&fit=crop&w=900&q=80",
+        alt: "Feathery green palm fronds growing indoors",
+        summary: "A compact palm with delicate fronds that appreciates gentle indoor light.",
+        light: ["low", "indirect"],
+        routine: ["weekly"],
+        petSafe: true,
+        tags: ["Pet-friendlier", "Soft texture"]
+      },
+      {
+        name: "Peperomia",
+        latin: "Peperomia obtusifolia",
+        image: "https://images.unsplash.com/photo-1597055181300-a8d9e4c7f7a3?auto=format&fit=crop&w=900&q=80",
+        alt: "Compact, leafy houseplant on a bright indoor shelf",
+        summary: "A compact plant with fleshy leaves that prefers a little time to dry between drinks.",
+        light: ["indirect", "bright"],
+        routine: ["rare", "weekly"],
+        petSafe: true,
+        tags: ["Pet-friendlier", "Compact"]
+      }
+    ];
+
+    const pages = Array.from(document.querySelectorAll(".page"));
+    const navLinks = Array.from(document.querySelectorAll(".main-nav a"));
+    const savedPlants = [];
+    const featuredPlants = plants.slice(0, 3);
+    const toast = document.querySelector("#toast");
+
+    function renderPlantCards(list, target) {
+      target.innerHTML = list.map((plant) => `
+        <article class="plant-card">
+          <img src="${plant.image}" alt="${plant.alt}" width="900" height="650" loading="lazy" decoding="async">
+          <div class="plant-card-body">
+            <h3>${plant.name}</h3>
+            <p class="plant-name">${plant.latin}</p>
+            <p>${plant.summary}</p>
+            <div class="tag-row">
+              ${plant.tags.map((tag) => `<span class="tag">${tag}</span>`).join("")}
+            </div>
+            <button class="button secondary save-button" type="button" data-plant="${plant.name}">
+              Save plant
+            </button>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    function setActivePage(pageId) {
+      const selectedPage = document.getElementById(pageId);
+      if (!selectedPage) return;
+
+      pages.forEach((page) => {
+        const isSelected = page.id === pageId;
+        page.classList.toggle("is-active", isSelected);
+        page.hidden = !isSelected;
+      });
+
+      navLinks.forEach((link) => {
+        const isCurrent = link.getAttribute("href") === `#${pageId}`;
+        if (isCurrent) {
+          link.setAttribute("aria-current", "page");
+        } else {
+          link.removeAttribute("aria-current");
+        }
+      });
+
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function showToast(message) {
+      toast.textContent = message;
+      toast.hidden = false;
+      window.setTimeout(() => {
+        toast.hidden = true;
+      }, 2600);
+    }
+
+    function updateSavedPlants() {
+      const count = savedPlants.length;
+      const countBadge = document.querySelector(".saved-count");
+      countBadge.textContent = `${count}`;
+      countBadge.setAttribute("aria-label", `${count} saved ${count === 1 ? "plant" : "plants"}`);
+
+      const savedContainer = document.querySelector("#saved-plants");
+      if (count === 0) {
+        savedContainer.textContent = "No plants saved yet. Use “Save plant” on a profile you like.";
+        return;
+      }
+
+      savedContainer.innerHTML = `
+        <ul class="saved-list">
+          ${savedPlants.map((plant) => `<li>${plant.name}</li>`).join("")}
+        </ul>
+      `;
+    }
+
+    function scorePlants(light, routine, needsPetSafe) {
+      return plants
+        .filter((plant) => !needsPetSafe || plant.petSafe)
+        .map((plant) => {
+          let score = 0;
+          if (plant.light.includes(light)) score += 2;
+          if (plant.routine.includes(routine)) score += 2;
+          if (needsPetSafe && plant.petSafe) score += 1;
+          return { plant, score };
+        })
+        .sort((first, second) => second.score - first.score)
+        .slice(0, 2)
+        .map((item) => item.plant);
+    }
+
+    function handleFinderSubmit(event) {
+      event.preventDefault();
+
+      const form = event.currentTarget;
+      if (!form.reportValidity()) return;
+
+      const light = form.elements.light.value;
+      const routine = form.elements.routine.value;
+      const needsPetSafe = form.elements.pets.checked;
+      const matches = scorePlants(light, routine, needsPetSafe);
+      const result = document.querySelector("#finder-result");
+
+      if (matches.length === 0) {
+        result.innerHTML = `<p>We couldn't find a close match. Try changing one answer, or browse the full plant guide.</p>`;
+        return;
+      }
+
+      const names = matches.map((plant) => `<strong>${plant.name}</strong>`).join(" or ");
+      result.innerHTML = `
+        <p>Your best starting match${matches.length > 1 ? "es are" : " is"} ${names}.</p>
+        <p>Check the plant's soil and light in your own space; care can vary with the season and room.</p>
+      `;
+    }
+
+    function handleSaveClick(event) {
+      const button = event.target.closest(".save-button");
+      if (!button) return;
+
+      const plant = plants.find((item) => item.name === button.dataset.plant);
+      if (!plant) return;
+
+      const alreadySaved = savedPlants.some((item) => item.name === plant.name);
+      if (alreadySaved) {
+        showToast(`${plant.name} is already in your saved list.`);
+        return;
+      }
+
+      savedPlants.push(plant);
+      updateSavedPlants();
+      showToast(`${plant.name} added to your saved list.`);
+    }
+
+    function initializeSite() {
+      renderPlantCards(featuredPlants, document.querySelector("#featured-plants"));
+      renderPlantCards(plants, document.querySelector("#all-plants"));
+      document.querySelector("#plant-count").textContent = `${plants.length} beginner-friendly plant profiles`;
+
+      document.querySelector("#plant-finder").addEventListener("submit", handleFinderSubmit);
+      document.addEventListener("click", handleSaveClick);
+
+      document.querySelectorAll(".care-check").forEach((checkbox) => {
+        checkbox.addEventListener("change", () => {
+          const checkedCount = document.querySelectorAll(".care-check:checked").length;
+          if (checkedCount === 4) {
+            showToast(`Lovely work—your weekly plant check-in is complete.`);
+          }
+        });
+      });
+
+      window.addEventListener("hashchange", () => {
+        const pageId = window.location.hash.slice(1) || "home";
+        setActivePage(pageId);
+      });
+
+      const initialPage = window.location.hash.slice(1) || "home";
+      setActivePage(initialPage);
+      updateSavedPlants();
+    }
+
+    initializeSite();
+  </script>
+</body>
+</html>
